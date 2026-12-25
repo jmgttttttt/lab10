@@ -37,8 +37,6 @@ int main(){
 	
 	
 	
-	
-	
 	cout << setw(13) << left << year; 
 	cout << setw(13) << left << prevBalance;
 	cout << setw(13) << left << interest;
@@ -46,7 +44,6 @@ int main(){
 	cout << setw(13) << left << payment;
 	cout << setw(13) << left << newBalance;
 	cout << "\n";	
-	
 	
 	prevBalance = newBalance;
     year++;
